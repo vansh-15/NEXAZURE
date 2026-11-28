@@ -3,213 +3,375 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NEXAZURE – Full-service creative and digital agency</title>
+<title>NEXAZURE – Creative and digital agency</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#EDF4FB; --surface:#FFFFFF; --ink:#0A1F44; --muted:#4A5E80; --azure:#1E6FFF; --deep:#0A1F44; --sun:#FFC845; --line:#C9D8EC; --on-deep:#EAF2FF; --soft:#A8BEE6;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#050B1A; --panel:#0B1730; --panel2:#0F1F40; --ink:#EAF1FF; --muted:#9CB0D6; --line:#1B2F5A;
+  --azure:#2F7BFF; --cyan:#3EE0F0; --sun:#FFC845; --node:62,224,240; --on-azure:#04122B;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#071329; --surface:#0E2247; --ink:#EAF2FF; --muted:#9FB3D6; --azure:#5B9BFF; --deep:#0E2247; --line:#1F3A6B; color-scheme:dark}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){--bg:#F3F7FF; --panel:#FFFFFF; --panel2:#E7EFFF; --ink:#08142E; --muted:#475B82; --line:#C9D8F2; --azure:#1760E6; --cyan:#0A7FA0; --node:23,96,230; --on-azure:#FFFFFF; color-scheme:light}
 }
-:root[data-theme="dark"]{--bg:#071329; --surface:#0E2247; --ink:#EAF2FF; --muted:#9FB3D6; --azure:#5B9BFF; --deep:#0E2247; --line:#1F3A6B; color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+:root[data-theme="light"]{--bg:#F3F7FF; --panel:#FFFFFF; --panel2:#E7EFFF; --ink:#08142E; --muted:#475B82; --line:#C9D8F2; --azure:#1760E6; --cyan:#0A7FA0; --node:23,96,230; --on-azure:#FFFFFF; color-scheme:light}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:Unbounded,"Trebuchet MS",system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;margin:0;line-height:1.12}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
-.logo{font:800 22px "Bricolage Grotesque",sans-serif;letter-spacing:.02em;text-decoration:none}
-.logo span{color:var(--azure)}
-nav a{margin-left:22px;text-decoration:none;font-weight:500;color:var(--muted)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.05rem Unbounded,sans-serif;letter-spacing:.01em}
+.logo svg{width:30px;height:30px}
+nav{display:flex;align-items:center;gap:26px}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
 nav a:hover{color:var(--ink)}
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding:48px 0 64px}
-.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);font-weight:800}
-.hero p{max-width:34em;color:var(--muted);font-size:1.15rem;margin:22px 0 30px}
-.btn{display:inline-block;background:var(--azure);color:#fff;font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
-.btn:hover{filter:brightness(1.08)}
-.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);margin-left:10px}
-.orbit{position:relative;aspect-ratio:1;width:100%;max-width:400px;justify-self:center}
-.orbit i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--azure)}
-.orbit i:nth-child(2){inset:14%;border-color:var(--line)}
-.orbit i:nth-child(3){inset:28%;background:var(--azure);border:0}
-.orbit i:nth-child(4){inset:auto;width:15%;height:15%;top:8%;right:14%;background:var(--sun);border:0;animation:drift 9s ease-in-out infinite alternate}
-.orbit b{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:800 1.3rem "Bricolage Grotesque",sans-serif;letter-spacing:.04em}
-@keyframes drift{to{transform:translate(-120%,260%)}}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--line);border-radius:16px;background:var(--surface);margin-bottom:8px}
-.pillars div{padding:22px 26px}
-.pillars div+div{border-left:2px solid var(--line)}
-.pillars h3{font-size:1.3rem}
-.pillars p{margin:4px 0 0;color:var(--muted)}
-section{padding:72px 0}
-.band{background:var(--deep);color:var(--on-deep)}
-.band .lead{color:var(--soft)}
-h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:700;max-width:17em}
-.lead{color:var(--muted);max-width:38em;margin:16px 0 36px}
-.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.groups div{border-top:3px solid var(--sun);padding-top:16px}
-.groups h3{font-size:1.3rem;margin-bottom:6px}
-.groups p{margin:0;color:var(--muted)}
-.svc{border-top:2px solid #284A85}
-.svc details{border-bottom:2px solid #284A85}
-.svc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 4px;font:700 clamp(1.25rem,2.6vw,1.75rem) "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
-.svc summary::-webkit-details-marker{display:none}
-.svc summary::after{content:"+";font-weight:500;color:var(--sun);font-size:2rem;transition:transform .2s}
-.svc details[open] summary::after{transform:rotate(45deg)}
-.svc ul{margin:0 0 24px;padding:0 4px 0 1.3em;columns:2;column-gap:40px;color:var(--soft)}
-.svc li{margin-bottom:4px;break-inside:avoid}
-.note{margin-top:28px;color:var(--soft)}
-.team{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.person{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:24px}
-.person.lead-p{grid-column:1/-1;border-color:var(--azure)}
-.person h3{font-size:1.4rem}
-.role{color:var(--azure);font-weight:600;margin:4px 0 10px}
-.person p{margin:0;color:var(--muted)}
-.assoc{margin-top:32px;color:var(--muted)}
+nav a.cta{background:var(--azure);color:var(--on-azure);padding:10px 20px;border-radius:999px}
+nav a.cta:hover{filter:brightness(1.1);color:var(--on-azure)}
+
+.hero{position:relative;overflow:hidden;min-height:min(86vh,760px);display:flex;align-items:center;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-top:60px;padding-bottom:60px}
+.hero h1{font-size:clamp(2.3rem,6.2vw,5rem);max-width:12em;font-weight:700}
+.hero p{max-width:35em;color:var(--muted);font-size:1.15rem;margin:26px 0 34px}
+.btn{display:inline-block;background:var(--azure);color:var(--on-azure);font:700 1rem Manrope,sans-serif;padding:15px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:10px}
+.btn.ghost:hover{border-color:var(--cyan)}
+.in>*{opacity:0;transform:translateY(14px);animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+.in>*:nth-child(2){animation-delay:.12s}.in>*:nth-child(3){animation-delay:.24s}
+@keyframes up{to{opacity:1;transform:none}}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr)}
+.pillars div{padding:26px 28px;border-right:1px solid var(--line)}
+.pillars div:last-child{border-right:0}
+.pillars h3{font-size:1.05rem;color:var(--cyan)}
+.pillars p{margin:6px 0 0;color:var(--muted)}
+
+section{padding:96px 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.7rem);max-width:17em}
+.lead{color:var(--muted);max-width:40em;margin:18px 0 0}
+.head{margin-bottom:48px}
+
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.groups div{background:var(--panel);padding:28px 24px}
+.groups h3{font-size:1.05rem;margin-bottom:10px}
+.groups p{margin:0;color:var(--muted);font-size:.97rem}
+.approach{margin-top:40px;padding-left:20px;border-left:3px solid var(--sun);max-width:46em;color:var(--muted)}
+.approach strong{color:var(--ink)}
+
+.svc{display:grid;grid-template-columns:minmax(260px,.9fr) 1.4fr;gap:28px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:18px}
+.tabs{display:flex;flex-direction:column;gap:4px}
+.tabs button{font:600 .98rem Manrope,sans-serif;color:var(--muted);background:transparent;border:0;text-align:left;padding:14px 16px;border-radius:12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.tabs button:hover{color:var(--ink);background:var(--panel2)}
+.tabs button[aria-selected="true"]{background:var(--azure);color:var(--on-azure)}
+.pane{background:var(--panel2);border-radius:16px;padding:36px;min-height:360px}
+.pane h3{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:10px}
+.pane>p{color:var(--muted);margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);background:var(--panel);padding:8px 16px;border-radius:999px;font-weight:500;font-size:.95rem}
+.note{margin-top:26px;color:var(--muted)}
+.note strong{color:var(--ink)}
+
+.assoc{margin-top:36px;color:var(--muted);font-size:.97rem}
 .assoc strong{color:var(--ink)}
-.small{font-size:.92rem}
+.fine{font-size:.88rem;opacity:.85}
+
+.crew{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.c{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.c.wide{grid-column:1/-1}
+.bar{display:flex;align-items:center;gap:7px;padding:11px 16px;border-bottom:1px solid var(--line);background:var(--panel2);font:500 .8rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--muted)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#FF6B8B}
+.bar i+i{background:var(--sun)}.bar i+i+i{background:var(--cyan)}
+.bar span{margin-left:8px}
+.cb{padding:24px;display:grid;gap:16px;flex:1;align-content:start}
+.card .cb{display:block}
+.card .bar{border-radius:0}
+.nm{display:grid;gap:2px}
+.nm h3{font-size:1.2rem}
+.rl{color:var(--cyan);font-weight:600;font-size:.93rem}
+.c p{margin:0;color:var(--muted);font-size:.96rem}
+.tg{display:flex;flex-wrap:wrap;gap:8px}
+.tg span{border:1px solid var(--line);background:var(--panel2);padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+.studio{grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+.col{display:grid;gap:14px}
+.stage{perspective:520px;display:grid;gap:18px}
+.cube{width:76px;height:76px;margin:26px auto 22px;position:relative;transform-style:preserve-3d;animation:spin 16s linear infinite}
+.cube b{position:absolute;inset:0;border:1.5px solid var(--cyan);background:rgba(var(--node),.08)}
+.cube b:nth-child(1){transform:translateZ(38px)}.cube b:nth-child(2){transform:rotateY(90deg) translateZ(38px)}.cube b:nth-child(3){transform:rotateY(180deg) translateZ(38px)}.cube b:nth-child(4){transform:rotateY(-90deg) translateZ(38px)}.cube b:nth-child(5){transform:rotateX(90deg) translateZ(38px)}.cube b:nth-child(6){transform:rotateX(-90deg) translateZ(38px)}
+@keyframes spin{to{transform:rotateX(360deg) rotateY(360deg)}}
+.tl{display:grid;gap:7px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg)}
+.tl div{height:24px;border-radius:6px;font:700 .72rem Manrope,sans-serif;display:flex;align-items:center;padding-left:10px;color:#04122B}
+.code{font:500 .84rem/1.75 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#071026;color:#C9D6F2;border-radius:10px;padding:14px 0;overflow-x:auto;counter-reset:l}
+.code div{counter-increment:l;white-space:pre;padding-right:16px}
+.code div::before{content:counter(l);display:inline-block;width:36px;text-align:right;margin-right:16px;color:#3B4E7A}
+.k{color:#C792EA}.s{color:#8BE9A8}.p{color:#3EE0F0}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.flow span{padding:7px 13px;border:1px solid var(--cyan);border-radius:999px;font-size:.82rem;font-weight:600}
+.flow em{width:14px;height:2px;background:var(--cyan)}
+.chart{display:flex;align-items:flex-end;gap:7px;height:62px;border-bottom:1px solid var(--line)}
+.chart b{flex:1;background:linear-gradient(var(--cyan),var(--azure));border-radius:4px 4px 0 0;opacity:.85}
+.haz{height:10px;background:repeating-linear-gradient(-45deg,var(--sun) 0 12px,#111 12px 24px)}
+.chk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk li{display:flex;gap:10px;align-items:center;font-weight:600;font-size:.92rem}
+.chk li::before{content:"\2713";display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:6px;background:var(--cyan);color:var(--bg);font-size:.8rem}
+.kb{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kb div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;gap:6px;align-content:start;min-height:92px}
+.kb h4{margin:0;font:600 .72rem Manrope,sans-serif;color:var(--muted)}
+.kb u{display:block;height:18px;border-radius:5px;background:var(--panel2);border:1px solid var(--line)}
+.kb div:last-child u{background:var(--azure);border-color:var(--azure)}
 .work{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:24px}
-.card h3{font-size:1.35rem;margin-bottom:6px}
-.card p{margin:0 0 14px;color:var(--muted)}
-.card ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.card a{color:var(--azure);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:48px}
-form{background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:16px}
-label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
-input,textarea,select{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p{margin:0 0 18px;color:var(--muted)}
+.card ul{list-style:none;margin:0;padding:0}
+.card li+li{border-top:1px solid var(--line)}
+.card a{display:block;padding:12px 0;font-weight:600;text-decoration:none}
+.card a:hover{color:var(--cyan)}
+
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;gap:16px}
+label{font-weight:600;font-size:.92rem;display:grid;gap:7px}
+input,textarea,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+input:focus,textarea:focus,select:focus{border-color:var(--cyan);outline:none}
 textarea{min-height:110px;resize:vertical}
-.band a.mail{color:var(--sun)}
-footer{padding:36px 0;color:var(--muted);font-size:.95rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-@media (max-width:860px){
-  .hero,.contact,.team,.work{grid-template-columns:1fr}
+.term{display:inline-flex;align-items:center;gap:2px;font:500 .95rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 18px;margin-bottom:26px;color:var(--muted)}
+.term b{color:var(--cyan);font-weight:500}
+.term i{width:8px;height:17px;margin-left:4px;background:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.orb{position:absolute;width:640px;height:640px;right:-160px;top:-120px;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(var(--node),.3),rgba(47,123,255,.18) 40%,transparent 68%);filter:blur(30px);animation:float 14s ease-in-out infinite alternate;pointer-events:none}
+@keyframes float{to{transform:translate(-60px,50px) scale(1.08)}}
+.marq{overflow:hidden;border-bottom:1px solid var(--line);background:var(--panel)}
+.marq div{display:flex;width:max-content;animation:slide 40s linear infinite}
+.marq span{font:600 1rem Unbounded,sans-serif;padding:18px 34px;color:var(--muted);white-space:nowrap}
+.marq span::after{content:"";display:inline-block;width:8px;height:8px;margin-left:68px;border-radius:50%;background:var(--azure)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.spot{position:relative;overflow:hidden}
+.spot::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(var(--node),.18),transparent 60%)}
+.spot:hover::before{opacity:1}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.93rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:900px){
+  nav a:not(.cta){display:none}
+  .pillars,.groups,.svc,.work,.contact{grid-template-columns:1fr}
   .groups{grid-template-columns:1fr 1fr}
-  .pillars{grid-template-columns:1fr}.pillars div+div{border-left:0;border-top:2px solid var(--line)}
-  .svc ul{columns:1}
-  .orbit{max-width:240px}
-  nav a:not(.keep){display:none}
+  .pillars div{border-right:0;border-bottom:1px solid var(--line)}
+  .tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px}
+  .tabs button{white-space:nowrap}
+  .pane{padding:26px;min-height:0}
+  .crew,.studio{grid-template-columns:1fr}
+  section{padding:68px 0}
 }
-@media (max-width:480px){.groups{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:520px){.kb{grid-template-columns:1fr 1fr}.chk{grid-template-columns:1fr}.groups{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.in>*{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <a class="logo" href="#top">NEXA<span>ZURE</span></a>
-    <nav><a href="#services">Services</a><a href="#team">Team</a><a href="#work">Work</a><a class="keep" href="#contact">Contact</a></nav>
-  </header>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="NEXAZURE home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="var(--cyan)" stroke-width="2" fill="none"><path d="M6 24 16 8l10 16"/><path d="M6 24h20"/></g><g fill="var(--azure)"><circle cx="6" cy="24" r="3.2"/><circle cx="16" cy="8" r="3.2"/><circle cx="26" cy="24" r="3.2"/></g></svg>
+      NEXAZURE
+    </a>
+    <nav><a href="#services">Services</a><a href="#team">Team</a><a href="#work">Work</a><a class="cta" href="#contact">Start a project</a></nav>
+  </div>
+</header>
 
-  <main id="top">
-    <div class="hero">
-      <div>
-        <h1>Full-service creative and digital agency</h1>
-        <p>We help businesses build a stronger brand, create a compelling online presence and reach the right audience through design, technology and digital marketing.</p>
-        <a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#services">Our services</a>
+<main id="top">
+  <div class="hero">
+    <div class="orb" aria-hidden="true"></div>
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap in">
+      <div class="term" aria-hidden="true"><b>nexazure</b>.run("<span id="ty"></span>")<i></i></div>
+      <h1>Brand, build and grow, all under one roof.</h1>
+      <p>NEXAZURE is a full-service creative and digital agency. We help businesses build a stronger brand, create a compelling online presence and reach the right audience through design, technology and digital marketing.</p>
+      <div><a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#services">Explore services</a></div>
+    </div>
+  </div>
+  <div class="marq" aria-hidden="true"><div id="mq"></div></div>
+  <div class="wrap pillars">
+    <div><h3>Strategy</h3><p>Plan with purpose</p></div>
+    <div><h3>Creativity</h3><p>Stand out with design</p></div>
+    <div><h3>Technology</h3><p>Build digital experiences</p></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="head"><h2>One team for your digital presence</h2><p class="lead">From the first impression of your brand to the website, content and campaigns that help it grow, creative and technical services work together here.</p></div>
+      <div class="groups">
+        <div><h3>Build your brand</h3><p>Identity, graphic design and creative direction.</p></div>
+        <div><h3>Grow your presence</h3><p>Social media, content, SEO and paid campaigns.</p></div>
+        <div><h3>Develop your platform</h3><p>Websites, digital experiences and AI-enabled solutions.</p></div>
+        <div><h3>Showcase your offering</h3><p>Video editing, 3D models and photorealistic renders.</p></div>
       </div>
-      <div class="orbit" role="img" aria-label="Concentric azure circles with a small yellow dot in orbit"><i></i><i></i><i></i><i></i><b>NX</b></div>
+      <p class="approach"><strong>Our approach.</strong> We focus on understanding each business, creating work that fits its audience and delivering practical digital solutions. Scope, timelines and performance goals are agreed with every client before work begins.</p>
     </div>
-    <div class="pillars">
-      <div><h3>Strategy</h3><p>Plan with purpose</p></div>
-      <div><h3>Creativity</h3><p>Stand out with design</p></div>
-      <div><h3>Technology</h3><p>Build digital experiences</p></div>
-    </div>
-  </main>
-</div>
+  </section>
 
-<section id="about">
-  <div class="wrap">
-    <h2>One team for your digital presence</h2>
-    <p class="lead">From the first impression of your brand to the website, content and campaigns that help it grow, we bring creative and technical services together under one roof.</p>
-    <div class="groups">
-      <div><h3>Build your brand</h3><p>Identity, graphic design and creative direction.</p></div>
-      <div><h3>Grow your presence</h3><p>Social media, content, SEO and paid campaigns.</p></div>
-      <div><h3>Develop your platform</h3><p>Websites, digital experiences and AI-enabled solutions.</p></div>
-      <div><h3>Showcase your offering</h3><p>Video editing, 3D models and photorealistic renders.</p></div>
+  <section id="services" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>Everything your business needs to grow online</h2><p class="lead">Choose a focused service or combine several into one coordinated plan.</p></div>
+      <div class="svc">
+        <div class="tabs" role="tablist" aria-label="Services" id="tabs"></div>
+        <div class="pane" id="pane" role="tabpanel" tabindex="0"></div>
+      </div>
+      <p class="note"><strong>Flexible engagement.</strong> Monthly retainers, one-time projects or combined service packages. Final deliverables and pricing are tailored to the brief.</p>
     </div>
-    <p class="lead" style="margin-top:36px"><strong style="color:var(--ink)">Our approach.</strong> We focus on understanding each business, creating work that fits its audience and delivering practical digital solutions. Scope, timelines and performance goals are agreed with every client before work begins.</p>
-  </div>
-</section>
+  </section>
 
-<section class="band" id="services">
-  <div class="wrap">
-    <h2>Everything your business needs to grow online</h2>
-    <p class="lead">Choose a focused service or combine several into one coordinated plan.</p>
-    <div class="svc">
-      <details open><summary>Social media management</summary><ul><li>Page creation and setup</li><li>Profile optimisation</li><li>Content calendars</li><li>Post, carousel and story design</li><li>Page management and publishing</li><li>Community engagement</li><li>Social reach and audience growth</li></ul></details>
-      <details><summary>Digital marketing and paid campaigns</summary><ul><li>Meta and Google paid campaigns</li><li>Campaign planning and setup</li><li>Audience targeting</li><li>Lead generation campaigns</li><li>Ad creative support</li><li>Monitoring and optimisation</li><li>Performance reporting</li></ul></details>
-      <details><summary>Search engine optimisation (SEO)</summary><ul><li>Website SEO audits</li><li>Keyword research</li><li>On-page SEO</li><li>Technical SEO coordination</li><li>Local SEO</li><li>Content optimisation</li><li>Search visibility improvement</li></ul></details>
-      <details><summary>Website development</summary><ul><li>Business and corporate websites</li><li>Landing pages</li><li>Portfolio websites</li><li>E-commerce solutions</li><li>Responsive design</li><li>Updates and maintenance</li><li>Contact forms and integrations</li></ul></details>
-      <details><summary>AI and digital solutions</summary><ul><li>AI-assisted content and creative workflows</li><li>Business process automation concepts</li><li>AI-powered website features and integrations</li><li>Custom digital solutions based on project requirements</li></ul></details>
-      <details><summary>Video editing and motion content</summary><ul><li>Reels and short-form videos</li><li>Promotional and brand videos</li><li>Product videos</li><li>Social media edits</li><li>Motion graphics</li><li>Video ads and campaign assets</li></ul></details>
-      <details><summary>3D modelling and rendering</summary><ul><li>3D product models</li><li>Product visualisation</li><li>3D renders</li><li>3D promotional visuals</li><li>Architectural and interior visualisation</li><li>3D animation, subject to project scope</li></ul></details>
-      <details><summary>Branding and graphic design</summary><ul><li>Logo design</li><li>Brand identity systems</li><li>Social media creatives</li><li>Brochures and catalogues</li><li>Company profiles</li><li>Packaging and marketing collateral</li></ul></details>
+  <section id="team" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>Creative thinking. Technical execution.</h2><p class="lead">A multidisciplinary team combining design, development, people operations and business growth.</p></div>
+      <div class="crew">
+        <article class="c wide"><div class="bar"><i></i><i></i><i></i><span>studio / creative-direction</span></div><div class="cb studio"><div class="col"><div class="nm"><h3>Tejaswa Awasthi</h3><span class="rl">Management, design, 3D, video, SEO and paid campaigns</span></div><p>Leads creative direction and project coordination, with hands-on involvement in graphic design, 3D modelling and rendering, video editing, SEO and paid campaign execution. Focused on translating business goals into clear visual communication and digital growth activities.</p><div class="tg"><span>Design</span><span>3D</span><span>Video</span><span>SEO</span><span>Paid campaigns</span></div></div>
+          <div class="stage" aria-hidden="true"><div class="cube"><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="tl"><div style="width:72%;background:#5B9BFF">Design</div><div style="width:55%;margin-left:22%;background:#3EE0F0">3D render</div><div style="width:82%;margin-left:8%;background:#FFC845">Video edit</div><div style="width:44%;margin-left:36%;background:#A99BFF">SEO</div><div style="width:38%;margin-left:12%;background:#FF8DA6">Campaigns</div></div></div></div></article>
+        <article class="c"><div class="bar"><i></i><i></i><i></i><span>vansh.ts</span></div><div class="cb"><div class="nm"><h3>Vansh Mishra</h3><span class="rl">Developer</span></div>
+          <div class="code" aria-hidden="true"><div><span class="k">const</span> <span class="p">vansh</span> = {</div><div>  role: <span class="s">"Developer"</span>,</div><div>  languages: <span class="s">"5+"</span>,</div><div>  also: <span class="s">"ethical-hacking tech"</span>,</div><div>  experience: [</div><div>    <span class="s">"Deloitte"</span>,</div><div>    <span class="s">"Amroha Police"</span>,</div><div>    <span class="s">"Innoveneers Technologies"</span>,</div><div>  ],</div><div>};</div></div>
+          <p>Works across software development, programming and technical implementation. Familiar with 5+ programming languages and ethical-hacking-related technologies. Experience and associations shared: Deloitte, Amroha Police and Innoveneers Technologies.</p></div></article>
+        <article class="c"><div class="bar"><i></i><i></i><i></i><span>people-ops / reports</span></div><div class="cb"><div class="nm"><h3>Shubham Sharma</h3><span class="rl">HR operations, recruitment and data reporting</span></div>
+          <div class="flow" aria-hidden="true"><span>Sourcing</span><em></em><span>Screening</span><em></em><span>Interview</span><em></em><span>Onboarding</span></div>
+          <div class="chart" aria-hidden="true"><b style="height:38%"></b><b style="height:55%"></b><b style="height:44%"></b><b style="height:72%"></b><b style="height:60%"></b><b style="height:90%"></b><b style="height:78%"></b></div>
+          <p>Experience in recruitment, HR operations and data reporting. Brings clear communication, organised execution and data-driven thinking to social media growth and client coordination.</p><div class="tg"><span>British Council</span><span>VATSGroup India</span></div></div></article>
+        <article class="c"><div class="haz" aria-hidden="true"></div><div class="bar"><i></i><i></i><i></i><span>site-operations / compliance</span></div><div class="cb"><div class="nm"><h3>Rishav Goswami</h3><span class="rl">Corporate HR and project-site operations head</span></div>
+          <ul class="chk"><li>HR operations</li><li>Payroll administration</li><li>Workforce management</li><li>Statutory compliance</li></ul>
+          <p>End-to-end HR and compliance across diverse industrial and infrastructure projects, handled for reputed client organisations.</p><div class="tg"><span>Reliance Industries</span><span>Tata Projects</span><span>AMNS</span><span>NCC</span><span>Adani Group</span></div></div></article>
+        <article class="c"><div class="bar"><i></i><i></i><i></i><span>sales / pipeline</span></div><div class="cb"><div class="nm"><h3>Adarsh Singh</h3><span class="rl">Sales and management</span></div>
+          <div class="kb" aria-hidden="true"><div><h4>Lead</h4><u></u><u></u></div><div><h4>Pitch</h4><u></u></div><div><h4>Proposal</h4><u></u></div><div><h4>Closed</h4><u></u></div></div>
+          <p>Sales and management experience, including as Chief Sales Executive at VATSGroup. Supports business development, client relationships and commercial coordination.</p></div></article>
+      </div>
+      <p class="assoc"><strong>Selected experience and associations:</strong> Utkarsh Tiwari (Pradhan and social worker), VATSGroup, VK Solar Energy, Hotel Red Orchid, Submarine Lounge, Priyadarshan Hotel, Deloitte, Amroha Police, Innoveneers Technologies, British Council.</p>
+      <p class="assoc fine">Names above reflect experience and associations shared by team members. Specific project scope and individual involvement can be discussed in a client meeting.</p>
     </div>
-    <p class="note"><strong style="color:var(--on-deep)">Flexible engagement.</strong> Monthly retainers, one-time projects or combined service packages. Final deliverables and pricing are tailored to the brief.</p>
-  </div>
-</section>
+  </section>
 
-<section id="team">
-  <div class="wrap">
-    <h2>Creative thinking. Technical execution.</h2>
-    <p class="lead">A multidisciplinary team combining design, development, people operations and business growth.</p>
-    <div class="team">
-      <div class="person lead-p"><h3>Tejaswa Awasthi</h3><div class="role">Management, design, 3D, video, SEO and paid campaigns</div><p>Leads creative direction and project coordination, with hands-on involvement in graphic design, 3D modelling and rendering, video editing, SEO and paid campaign execution. Focused on translating business goals into clear visual communication and digital growth activities.</p></div>
-      <div class="person"><h3>Vansh Mishra</h3><div class="role">Developer</div><p>Works across software development, programming and technical implementation. Familiar with 5+ programming languages and ethical-hacking-related technologies. Experience and associations shared: Deloitte, Amroha Police and Innoveneers Technologies.</p></div>
-      <div class="person"><h3>Shubham Sharma</h3><div class="role">HR operations, recruitment and data reporting</div><p>Experience in recruitment, HR operations and data reporting, including work with the British Council and VATSGroup India. Brings clear communication, organised execution and data-driven thinking to social media growth and client coordination.</p></div>
-      <div class="person"><h3>Rishav Goswami</h3><div class="role">Corporate HR and project-site operations head</div><p>End-to-end HR operations, payroll administration, workforce management and statutory compliance across diverse industrial and infrastructure projects. Experienced in HR and compliance operations for client organisations including Reliance Industries, Tata Projects, AMNS, NCC and Adani Group.</p></div>
-      <div class="person"><h3>Adarsh Singh</h3><div class="role">Sales and management</div><p>Sales and management experience, including as Chief Sales Executive at VATSGroup. Supports business development, client relationships and commercial coordination.</p></div>
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>Selected work</h2><p class="lead">What we have built, and the pages we manage today.</p></div>
+      <div class="work">
+        <div class="card"><div class="bar"><i></i><i></i><i></i><span>viewport / 3d + graphics</span></div><div class="cb"><h3>3D and graphic work</h3><p>Our 3D portfolio and design work.</p><ul><li><a href="https://www.artstation.com/tejaswaawasthi" target="_blank" rel="noopener">ArtStation portfolio</a></li><li><a href="https://drive.google.com/drive/folders/17hWeXLizdeFQyRk9y9BvsUfsIJCESrXS" target="_blank" rel="noopener">Design samples folder</a></li></ul></div></div>
+        <div class="card"><div class="bar"><i></i><i></i><i></i><span>https://  websites + apps</span></div><div class="cb"><h3>Websites and apps</h3><p>Created by our team.</p><ul><li><a href="https://www.vksolarsolutions.com/" target="_blank" rel="noopener">VK Solar Solutions website</a></li><li><a href="https://play.google.com/store/apps/details?id=com.solarsevahome.app" target="_blank" rel="noopener">Solar Seva Home app</a></li><li><a href="https://www.vatsgroup.co.in/about" target="_blank" rel="noopener">VATSGroup website</a></li></ul></div></div>
+        <div class="card"><div class="bar"><i></i><i></i><i></i><span>@  managed accounts</span></div><div class="cb"><h3>Social pages</h3><p>Currently managed by us.</p><ul><li><a href="https://www.instagram.com/vatsgroupindia/" target="_blank" rel="noopener">VATSGroup India on Instagram</a></li><li><a href="https://www.instagram.com/utkarsh_tiwari_3986" target="_blank" rel="noopener">Utkarsh Tiwari on Instagram</a></li></ul></div></div>
+      </div>
     </div>
-    <p class="assoc"><strong>Selected experience and associations:</strong> Utkarsh Tiwari (Pradhan and social worker), VATSGroup, VK Solar Energy, Hotel Red Orchid, Submarine Lounge, Priyadarshan Hotel, Deloitte, Amroha Police, Innoveneers Technologies, British Council.</p>
-    <p class="small" style="color:var(--muted)">Names above reflect experience and associations shared by team members. Specific project scope and individual involvement can be discussed in a client meeting.</p>
-  </div>
-</section>
+  </section>
 
-<section class="band" id="work">
-  <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="lead">A look at what we have built and the pages we manage.</p>
-    <div class="work">
-      <div class="card"><h3>3D and graphic work</h3><p>Our 3D portfolio and design work.</p><ul><li><a href="https://www.artstation.com/tejaswaawasthi" target="_blank" rel="noopener">ArtStation portfolio</a></li><li><a href="https://drive.google.com/drive/folders/17hWeXLizdeFQyRk9y9BvsUfsIJCESrXS" target="_blank" rel="noopener">Design samples folder</a></li></ul></div>
-      <div class="card"><h3>Websites and apps</h3><p>Created by our team.</p><ul><li><a href="https://www.vksolarsolutions.com/" target="_blank" rel="noopener">VK Solar Solutions website</a></li><li><a href="https://play.google.com/store/apps/details?id=com.solarsevahome.app" target="_blank" rel="noopener">Solar Seva Home app</a></li><li><a href="https://www.vatsgroup.co.in/about" target="_blank" rel="noopener">VATSGroup website</a></li></ul></div>
-      <div class="card"><h3>Social pages</h3><p>Currently managed by us.</p><ul><li><a href="https://www.instagram.com/vatsgroupindia/" target="_blank" rel="noopener">VATSGroup India on Instagram</a></li><li><a href="https://www.instagram.com/utkarsh_tiwari_3986" target="_blank" rel="noopener">Utkarsh Tiwari on Instagram</a></li></ul></div>
+  <section id="contact" style="padding-top:0">
+    <div class="wrap contact">
+      <div><h2>Have a business to grow or an idea to build?</h2><p class="lead">Tell us what you want to achieve. We’ll recommend the right mix of creative, development and marketing services for your goals. The next project could be yours.</p></div>
+      <form id="f">
+        <div class="bar" style="margin:-30px -30px 0"><i></i><i></i><i></i><span>new-enquiry</span></div>
+        <label>Your name<input id="n" required autocomplete="name"></label>
+        <label>Email<input id="e" type="email" required autocomplete="email"></label>
+        <label>Phone or WhatsApp<input id="p" type="tel" autocomplete="tel"></label>
+        <label>What do you need?<select id="s"></select></label>
+        <label>About your project<textarea id="m" required></textarea></label>
+        <button class="btn" type="submit">Send enquiry</button>
+      </form>
     </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<section id="contact">
-  <div class="wrap contact">
-    <div>
-      <h2>Have a business to grow or an idea to build?</h2>
-      <p class="lead">Tell us what you want to achieve. We can recommend the right combination of creative, development and marketing services for your goals. The next project could be yours.</p>
-    </div>
-    <form id="f">
-      <label>Your name<input id="n" required autocomplete="name"></label>
-      <label>Email<input id="e" type="email" required autocomplete="email"></label>
-      <label>Phone or WhatsApp<input id="p" type="tel" autocomplete="tel"></label>
-      <label>What do you need?
-        <select id="s"><option>Social media management</option><option>Digital marketing and paid campaigns</option><option>SEO</option><option>Website development</option><option>AI and digital solutions</option><option>Video editing and motion content</option><option>3D modelling and rendering</option><option>Branding and graphic design</option><option>A combination</option></select>
-      </label>
-      <label>About your project<textarea id="m" required></textarea></label>
-      <button class="btn" type="submit">Send enquiry</button>
-    </form>
-  </div>
-</section>
-
-<footer><div class="wrap"><span>© 2026 NEXAZURE</span><span>Creative · Technology · Digital growth</span></div></footer>
+<footer><div class="wrap"><span>© 2026 NEXAZURE</span><span>Creative, technology and digital growth</span></div></footer>
 
 <script>
+var S=[
+["Social media management","Run your accounts day to day so your brand stays active and consistent.",["Page creation and setup","Profile optimisation","Content calendars","Post, carousel and story design","Page management and publishing","Community engagement","Social reach and audience growth"]],
+["Digital marketing and paid campaigns","Campaigns that reach the right people and show what they delivered.",["Meta and Google paid campaigns","Campaign planning and setup","Audience targeting","Lead generation campaigns","Ad creative support","Monitoring and optimisation","Performance reporting"]],
+["Search engine optimisation","Help customers find you when they search.",["Website SEO audits","Keyword research","On-page SEO","Technical SEO coordination","Local SEO","Content optimisation","Search visibility improvement"]],
+["Website development","Websites that load fast, look right on every screen and are easy to update.",["Business and corporate websites","Landing pages","Portfolio websites","E-commerce solutions","Responsive design","Updates and maintenance","Contact forms and integrations"]],
+["AI and digital solutions","Practical ways to use AI and automation in your content and operations.",["AI-assisted content and creative workflows","Business process automation concepts","AI-powered website features and integrations","Custom digital solutions based on project requirements"]],
+["Video editing and motion content","Footage turned into clear, polished video for the place it will be watched.",["Reels and short-form videos","Promotional and brand videos","Product videos","Social media edits","Motion graphics","Video ads and campaign assets"]],
+["3D modelling and rendering","Realistic 3D visuals for products, spaces and ideas.",["3D product models","Product visualisation","3D renders","3D promotional visuals","Architectural and interior visualisation","3D animation, subject to project scope"]],
+["Branding and graphic design","An identity and materials that make your business easy to recognise.",["Logo design","Brand identity systems","Social media creatives","Brochures and catalogues","Company profiles","Packaging and marketing collateral"]]
+];
+var tabs=document.getElementById('tabs'),pane=document.getElementById('pane'),sel=document.getElementById('s');
+function show(i){
+  [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+  var d=S[i];
+  pane.innerHTML='<h3></h3><p></p><ul class="chips"></ul>';
+  pane.children[0].textContent=d[0];pane.children[1].textContent=d[1];
+  d[2].forEach(function(t){var l=document.createElement('li');l.textContent=t;pane.children[2].appendChild(l)});
+}
+S.forEach(function(d,i){
+  var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=d[0];
+  b.onclick=function(){show(i)};
+  b.onkeydown=function(e){var k=e.key,n=k==='ArrowDown'||k==='ArrowRight'?1:k==='ArrowUp'||k==='ArrowLeft'?-1:0;if(n){e.preventDefault();var j=(i+n+S.length)%S.length;show(j);tabs.children[j].focus()}};
+  tabs.appendChild(b);
+  var o=document.createElement('option');o.textContent=d[0];sel.appendChild(o);
+});
+var o=document.createElement('option');o.textContent='A combination';sel.appendChild(o);
+show(0);
+
+var mq=document.getElementById('mq');
+for(var r=0;r<2;r++)S.forEach(function(d){var s=document.createElement('span');s.textContent=d[0];mq.appendChild(s)});
+
+document.querySelectorAll('.groups div,.card,.c,form').forEach(function(el){
+  el.classList.add('spot');
+  el.addEventListener('pointermove',function(e){var b=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-b.left)+'px');el.style.setProperty('--my',(e.clientY-b.top)+'px')});
+});
+
+(function(){
+  var W=['website','mobile_app','social_campaign','seo_audit','3d_render','brand_video','logo_identity','ai_workflow'],ty=document.getElementById('ty'),w=0,c=0,del=false;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches){ty.textContent=W[0];return}
+  (function tick(){
+    var s=W[w];
+    c+=del?-1:1;ty.textContent=s.slice(0,c);
+    var d=del?35:75;
+    if(!del&&c===s.length){del=true;d=1300}
+    else if(del&&c===0){del=false;w=(w+1)%W.length;d=350}
+    setTimeout(tick,d);
+  })();
+})();
+
 document.getElementById('f').addEventListener('submit',function(ev){
   ev.preventDefault();
   var g=function(i){return document.getElementById(i).value};
   var body='Name: '+g('n')+'\nEmail: '+g('e')+'\nPhone: '+g('p')+'\nService: '+g('s')+'\n\n'+g('m');
   location.href='mailto:hello@nexazure.com?subject='+encodeURIComponent('Project enquiry: '+g('s'))+'&body='+encodeURIComponent(body);
 });
+
+(function(){
+  var c=document.getElementById('net'),x=c.getContext('2d'),P=[],m={x:-999,y:-999},W,H,D,
+  still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var raf;
+  function size(){
+    cancelAnimationFrame(raf);
+    D=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);
+    var n=Math.round(W*H/15000);P=[];
+    for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});
+    draw();
+  }
+  function draw(){
+    var rgb=getComputedStyle(document.documentElement).getPropertyValue('--node').trim()||'62,224,240';
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<P.length;i++){
+      var a=P[i];
+      if(!still){
+        a.x+=a.vx;a.y+=a.vy;
+        if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+        var dx=m.x-a.x,dy=m.y-a.y,d=Math.sqrt(dx*dx+dy*dy);
+        if(d<160){a.x+=dx*.012;a.y+=dy*.012}
+      }
+      for(var j=i+1;j<P.length;j++){
+        var b=P[j],ex=a.x-b.x,ey=a.y-b.y,e=Math.sqrt(ex*ex+ey*ey);
+        if(e<125){x.strokeStyle='rgba('+rgb+','+(.32*(1-e/125))+')';x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}
+      }
+      x.fillStyle='rgba('+rgb+',.85)';x.beginPath();x.arc(a.x,a.y,1.8,0,6.283);x.fill();
+    }
+    if(!still)raf=requestAnimationFrame(draw);
+  }
+  c.parentNode.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+  c.parentNode.addEventListener('pointerleave',function(){m.x=m.y=-999});
+  var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(size,150)});
+  size();
+})();
 </script>
 </body>
 </html>
