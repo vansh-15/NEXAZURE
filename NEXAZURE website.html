@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXAZURE – Full-service creative and digital agency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF4FB; --surface:#FFFFFF; --ink:#0A1F44; --muted:#4A5E80; --azure:#1E6FFF; --deep:#0A1F44; --sun:#FFC845; --line:#C9D8EC; --on-deep:#EAF2FF; --soft:#A8BEE6;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#071329; --surface:#0E2247; --ink:#EAF2FF; --muted:#9FB3D6; --azure:#5B9BFF; --deep:#0E2247; --line:#1F3A6B; color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#071329; --surface:#0E2247; --ink:#EAF2FF; --muted:#9FB3D6; --azure:#5B9BFF; --deep:#0E2247; --line:#1F3A6B; color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{font:800 22px "Bricolage Grotesque",sans-serif;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--azure)}
+nav a{margin-left:22px;text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding:48px 0 64px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);font-weight:800}
+.hero p{max-width:34em;color:var(--muted);font-size:1.15rem;margin:22px 0 30px}
+.btn{display:inline-block;background:var(--azure);color:#fff;font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);margin-left:10px}
+.orbit{position:relative;aspect-ratio:1;width:100%;max-width:400px;justify-self:center}
+.orbit i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--azure)}
+.orbit i:nth-child(2){inset:14%;border-color:var(--line)}
+.orbit i:nth-child(3){inset:28%;background:var(--azure);border:0}
+.orbit i:nth-child(4){inset:auto;width:15%;height:15%;top:8%;right:14%;background:var(--sun);border:0;animation:drift 9s ease-in-out infinite alternate}
+.orbit b{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:800 1.3rem "Bricolage Grotesque",sans-serif;letter-spacing:.04em}
+@keyframes drift{to{transform:translate(-120%,260%)}}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--line);border-radius:16px;background:var(--surface);margin-bottom:8px}
+.pillars div{padding:22px 26px}
+.pillars div+div{border-left:2px solid var(--line)}
+.pillars h3{font-size:1.3rem}
+.pillars p{margin:4px 0 0;color:var(--muted)}
+section{padding:72px 0}
+.band{background:var(--deep);color:var(--on-deep)}
+.band .lead{color:var(--soft)}
+h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:700;max-width:17em}
+.lead{color:var(--muted);max-width:38em;margin:16px 0 36px}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.groups div{border-top:3px solid var(--sun);padding-top:16px}
+.groups h3{font-size:1.3rem;margin-bottom:6px}
+.groups p{margin:0;color:var(--muted)}
+.svc{border-top:2px solid #284A85}
+.svc details{border-bottom:2px solid #284A85}
+.svc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 4px;font:700 clamp(1.25rem,2.6vw,1.75rem) "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+.svc summary::-webkit-details-marker{display:none}
+.svc summary::after{content:"+";font-weight:500;color:var(--sun);font-size:2rem;transition:transform .2s}
+.svc details[open] summary::after{transform:rotate(45deg)}
+.svc ul{margin:0 0 24px;padding:0 4px 0 1.3em;columns:2;column-gap:40px;color:var(--soft)}
+.svc li{margin-bottom:4px;break-inside:avoid}
+.note{margin-top:28px;color:var(--soft)}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.person{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:24px}
+.person.lead-p{grid-column:1/-1;border-color:var(--azure)}
+.person h3{font-size:1.4rem}
+.role{color:var(--azure);font-weight:600;margin:4px 0 10px}
+.person p{margin:0;color:var(--muted)}
+.assoc{margin-top:32px;color:var(--muted)}
+.assoc strong{color:var(--ink)}
+.small{font-size:.92rem}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-size:1.35rem;margin-bottom:6px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.card ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.card a{color:var(--azure);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:48px}
+form{background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:16px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea,select{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:12px}
+textarea{min-height:110px;resize:vertical}
+.band a.mail{color:var(--sun)}
+footer{padding:36px 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){
+  .hero,.contact,.team,.work{grid-template-columns:1fr}
+  .groups{grid-template-columns:1fr 1fr}
+  .pillars{grid-template-columns:1fr}.pillars div+div{border-left:0;border-top:2px solid var(--line)}
+  .svc ul{columns:1}
+  .orbit{max-width:240px}
+  nav a:not(.keep){display:none}
+}
+@media (max-width:480px){.groups{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top">NEXA<span>ZURE</span></a>
+    <nav><a href="#services">Services</a><a href="#team">Team</a><a href="#work">Work</a><a class="keep" href="#contact">Contact</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Full-service creative and digital agency</h1>
+        <p>We help businesses build a stronger brand, create a compelling online presence and reach the right audience through design, technology and digital marketing.</p>
+        <a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#services">Our services</a>
+      </div>
+      <div class="orbit" role="img" aria-label="Concentric azure circles with a small yellow dot in orbit"><i></i><i></i><i></i><i></i><b>NX</b></div>
+    </div>
+    <div class="pillars">
+      <div><h3>Strategy</h3><p>Plan with purpose</p></div>
+      <div><h3>Creativity</h3><p>Stand out with design</p></div>
+      <div><h3>Technology</h3><p>Build digital experiences</p></div>
+    </div>
+  </main>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>One team for your digital presence</h2>
+    <p class="lead">From the first impression of your brand to the website, content and campaigns that help it grow, we bring creative and technical services together under one roof.</p>
+    <div class="groups">
+      <div><h3>Build your brand</h3><p>Identity, graphic design and creative direction.</p></div>
+      <div><h3>Grow your presence</h3><p>Social media, content, SEO and paid campaigns.</p></div>
+      <div><h3>Develop your platform</h3><p>Websites, digital experiences and AI-enabled solutions.</p></div>
+      <div><h3>Showcase your offering</h3><p>Video editing, 3D models and photorealistic renders.</p></div>
+    </div>
+    <p class="lead" style="margin-top:36px"><strong style="color:var(--ink)">Our approach.</strong> We focus on understanding each business, creating work that fits its audience and delivering practical digital solutions. Scope, timelines and performance goals are agreed with every client before work begins.</p>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Everything your business needs to grow online</h2>
+    <p class="lead">Choose a focused service or combine several into one coordinated plan.</p>
+    <div class="svc">
+      <details open><summary>Social media management</summary><ul><li>Page creation and setup</li><li>Profile optimisation</li><li>Content calendars</li><li>Post, carousel and story design</li><li>Page management and publishing</li><li>Community engagement</li><li>Social reach and audience growth</li></ul></details>
+      <details><summary>Digital marketing and paid campaigns</summary><ul><li>Meta and Google paid campaigns</li><li>Campaign planning and setup</li><li>Audience targeting</li><li>Lead generation campaigns</li><li>Ad creative support</li><li>Monitoring and optimisation</li><li>Performance reporting</li></ul></details>
+      <details><summary>Search engine optimisation (SEO)</summary><ul><li>Website SEO audits</li><li>Keyword research</li><li>On-page SEO</li><li>Technical SEO coordination</li><li>Local SEO</li><li>Content optimisation</li><li>Search visibility improvement</li></ul></details>
+      <details><summary>Website development</summary><ul><li>Business and corporate websites</li><li>Landing pages</li><li>Portfolio websites</li><li>E-commerce solutions</li><li>Responsive design</li><li>Updates and maintenance</li><li>Contact forms and integrations</li></ul></details>
+      <details><summary>AI and digital solutions</summary><ul><li>AI-assisted content and creative workflows</li><li>Business process automation concepts</li><li>AI-powered website features and integrations</li><li>Custom digital solutions based on project requirements</li></ul></details>
+      <details><summary>Video editing and motion content</summary><ul><li>Reels and short-form videos</li><li>Promotional and brand videos</li><li>Product videos</li><li>Social media edits</li><li>Motion graphics</li><li>Video ads and campaign assets</li></ul></details>
+      <details><summary>3D modelling and rendering</summary><ul><li>3D product models</li><li>Product visualisation</li><li>3D renders</li><li>3D promotional visuals</li><li>Architectural and interior visualisation</li><li>3D animation, subject to project scope</li></ul></details>
+      <details><summary>Branding and graphic design</summary><ul><li>Logo design</li><li>Brand identity systems</li><li>Social media creatives</li><li>Brochures and catalogues</li><li>Company profiles</li><li>Packaging and marketing collateral</li></ul></details>
+    </div>
+    <p class="note"><strong style="color:var(--on-deep)">Flexible engagement.</strong> Monthly retainers, one-time projects or combined service packages. Final deliverables and pricing are tailored to the brief.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <h2>Creative thinking. Technical execution.</h2>
+    <p class="lead">A multidisciplinary team combining design, development, people operations and business growth.</p>
+    <div class="team">
+      <div class="person lead-p"><h3>Tejaswa Awasthi</h3><div class="role">Management, design, 3D, video, SEO and paid campaigns</div><p>Leads creative direction and project coordination, with hands-on involvement in graphic design, 3D modelling and rendering, video editing, SEO and paid campaign execution. Focused on translating business goals into clear visual communication and digital growth activities.</p></div>
+      <div class="person"><h3>Vansh Mishra</h3><div class="role">Developer</div><p>Works across software development, programming and technical implementation. Familiar with 5+ programming languages and ethical-hacking-related technologies. Experience and associations shared: Deloitte, Amroha Police and Innoveneers Technologies.</p></div>
+      <div class="person"><h3>Shubham Sharma</h3><div class="role">HR operations, recruitment and data reporting</div><p>Experience in recruitment, HR operations and data reporting, including work with the British Council and VATSGroup India. Brings clear communication, organised execution and data-driven thinking to social media growth and client coordination.</p></div>
+      <div class="person"><h3>Rishav Goswami</h3><div class="role">Corporate HR and project-site operations head</div><p>End-to-end HR operations, payroll administration, workforce management and statutory compliance across diverse industrial and infrastructure projects. Experienced in HR and compliance operations for client organisations including Reliance Industries, Tata Projects, AMNS, NCC and Adani Group.</p></div>
+      <div class="person"><h3>Adarsh Singh</h3><div class="role">Sales and management</div><p>Sales and management experience, including as Chief Sales Executive at VATSGroup. Supports business development, client relationships and commercial coordination.</p></div>
+    </div>
+    <p class="assoc"><strong>Selected experience and associations:</strong> Utkarsh Tiwari (Pradhan and social worker), VATSGroup, VK Solar Energy, Hotel Red Orchid, Submarine Lounge, Priyadarshan Hotel, Deloitte, Amroha Police, Innoveneers Technologies, British Council.</p>
+    <p class="small" style="color:var(--muted)">Names above reflect experience and associations shared by team members. Specific project scope and individual involvement can be discussed in a client meeting.</p>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="lead">A look at what we have built and the pages we manage.</p>
+    <div class="work">
+      <div class="card"><h3>3D and graphic work</h3><p>Our 3D portfolio and design work.</p><ul><li><a href="https://www.artstation.com/tejaswaawasthi" target="_blank" rel="noopener">ArtStation portfolio</a></li><li><a href="https://drive.google.com/drive/folders/17hWeXLizdeFQyRk9y9BvsUfsIJCESrXS" target="_blank" rel="noopener">Design samples folder</a></li></ul></div>
+      <div class="card"><h3>Websites and apps</h3><p>Created by our team.</p><ul><li><a href="https://www.vksolarsolutions.com/" target="_blank" rel="noopener">VK Solar Solutions website</a></li><li><a href="https://play.google.com/store/apps/details?id=com.solarsevahome.app" target="_blank" rel="noopener">Solar Seva Home app</a></li><li><a href="https://www.vatsgroup.co.in/about" target="_blank" rel="noopener">VATSGroup website</a></li></ul></div>
+      <div class="card"><h3>Social pages</h3><p>Currently managed by us.</p><ul><li><a href="https://www.instagram.com/vatsgroupindia/" target="_blank" rel="noopener">VATSGroup India on Instagram</a></li><li><a href="https://www.instagram.com/utkarsh_tiwari_3986" target="_blank" rel="noopener">Utkarsh Tiwari on Instagram</a></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Have a business to grow or an idea to build?</h2>
+      <p class="lead">Tell us what you want to achieve. We can recommend the right combination of creative, development and marketing services for your goals. The next project could be yours.</p>
+    </div>
+    <form id="f">
+      <label>Your name<input id="n" required autocomplete="name"></label>
+      <label>Email<input id="e" type="email" required autocomplete="email"></label>
+      <label>Phone or WhatsApp<input id="p" type="tel" autocomplete="tel"></label>
+      <label>What do you need?
+        <select id="s"><option>Social media management</option><option>Digital marketing and paid campaigns</option><option>SEO</option><option>Website development</option><option>AI and digital solutions</option><option>Video editing and motion content</option><option>3D modelling and rendering</option><option>Branding and graphic design</option><option>A combination</option></select>
+      </label>
+      <label>About your project<textarea id="m" required></textarea></label>
+      <button class="btn" type="submit">Send enquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 NEXAZURE</span><span>Creative · Technology · Digital growth</span></div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var g=function(i){return document.getElementById(i).value};
+  var body='Name: '+g('n')+'\nEmail: '+g('e')+'\nPhone: '+g('p')+'\nService: '+g('s')+'\n\n'+g('m');
+  location.href='mailto:hello@nexazure.com?subject='+encodeURIComponent('Project enquiry: '+g('s'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
