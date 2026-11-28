@@ -91,23 +91,12 @@ h2{font-size:clamp(1.7rem,3.6vw,2.7rem);max-width:17em}
 .bar i+i{background:var(--sun)}.bar i+i+i{background:var(--cyan)}
 .bar span{margin-left:8px}
 .cb{padding:24px;display:grid;gap:16px;flex:1;align-content:start}
-.card .cb{display:block}
-.card .bar{border-radius:0}
 .nm{display:grid;gap:2px}
 .nm h3{font-size:1.2rem}
 .rl{color:var(--cyan);font-weight:600;font-size:.93rem}
 .c p{margin:0;color:var(--muted);font-size:.96rem}
 .tg{display:flex;flex-wrap:wrap;gap:8px}
 .tg span{border:1px solid var(--line);background:var(--panel2);padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
-.studio{grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
-.col{display:grid;gap:14px}
-.stage{perspective:520px;display:grid;gap:18px}
-.cube{width:76px;height:76px;margin:26px auto 22px;position:relative;transform-style:preserve-3d;animation:spin 16s linear infinite}
-.cube b{position:absolute;inset:0;border:1.5px solid var(--cyan);background:rgba(var(--node),.08)}
-.cube b:nth-child(1){transform:translateZ(38px)}.cube b:nth-child(2){transform:rotateY(90deg) translateZ(38px)}.cube b:nth-child(3){transform:rotateY(180deg) translateZ(38px)}.cube b:nth-child(4){transform:rotateY(-90deg) translateZ(38px)}.cube b:nth-child(5){transform:rotateX(90deg) translateZ(38px)}.cube b:nth-child(6){transform:rotateX(-90deg) translateZ(38px)}
-@keyframes spin{to{transform:rotateX(360deg) rotateY(360deg)}}
-.tl{display:grid;gap:7px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg)}
-.tl div{height:24px;border-radius:6px;font:700 .72rem Manrope,sans-serif;display:flex;align-items:center;padding-left:10px;color:#04122B}
 .code{font:500 .84rem/1.75 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:#071026;color:#C9D6F2;border-radius:10px;padding:14px 0;overflow-x:auto;counter-reset:l}
 .code div{counter-increment:l;white-space:pre;padding-right:16px}
 .code div::before{content:counter(l);display:inline-block;width:36px;text-align:right;margin-right:16px;color:#3B4E7A}
@@ -127,35 +116,11 @@ h2{font-size:clamp(1.7rem,3.6vw,2.7rem);max-width:17em}
 .kb u{display:block;height:18px;border-radius:5px;background:var(--panel2);border:1px solid var(--line)}
 .kb div:last-child u{background:var(--azure);border-color:var(--azure)}
 .hl{border-color:var(--cyan);box-shadow:0 0 0 1px rgba(var(--node),.35),0 28px 70px -28px rgba(var(--node),.55)}
-.vh p{max-width:52em}
-.ide{display:grid;grid-template-columns:210px minmax(0,1fr);background:#071026;color:#C9D6F2;font:500 .86rem/1.75 ui-monospace,"SF Mono",Menlo,Consolas,monospace;border-top:1px solid var(--line)}
-.ex{border-right:1px solid #16264A;padding:14px 0;display:grid;align-content:start;gap:2px}
-.ex h5{margin:0 0 8px;padding:0 16px;font:600 .72rem Manrope,sans-serif;color:#6F86B8}
-.ex button{font:inherit;color:#9CB0D6;background:none;border:0;border-left:2px solid transparent;text-align:left;padding:5px 16px;cursor:pointer;white-space:nowrap}
-.ex button:hover{color:#fff}
-.ex button[aria-current="true"]{background:#0F1F40;color:#fff;border-left-color:#3EE0F0}
-.ed{min-width:0;display:grid;grid-template-rows:auto 1fr auto}
-.fn{padding:8px 18px;border-bottom:1px solid #16264A;color:#fff;font-size:.8rem;background:#0B1733}
-.ed .code{border-radius:0;padding:14px 0;min-height:236px}
-.t2{border-top:1px solid #16264A;padding:12px 18px;color:#9CB0D6;background:#050C1E}
-.t2 div{line-height:1.6}
-.cur{display:inline-block;width:8px;height:15px;background:#3EE0F0;vertical-align:middle;animation:blink 1s steps(1) infinite}
-.stat{display:flex;justify-content:space-between;gap:12px;background:var(--azure);color:var(--on-azure);font:600 .75rem Manrope,sans-serif;padding:6px 16px}
-.vgrid{display:grid;grid-template-columns:minmax(270px,.75fr) 1.8fr}
-.pf{padding:30px 28px;display:grid;gap:14px;align-content:start;background:linear-gradient(160deg,rgba(var(--node),.16),transparent 65%);border-right:1px solid var(--line)}
-.pf h3{font-size:clamp(1.5rem,2.6vw,2rem)}
-.pf p{max-width:none}
-.ring{width:88px;height:88px;border-radius:50%;padding:3px;background:conic-gradient(var(--cyan),var(--azure),var(--sun),var(--cyan))}
-.ring b{width:100%;height:100%;border-radius:50%;background:var(--panel);display:grid;place-items:center;font:700 1.35rem Unbounded,sans-serif;color:var(--cyan)}
-.vgrid .ide{border-top:0}
-.ex button::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:10px;background:var(--ic,#6F86B8)}
 .code div:hover{background:#0F1F40}
-.t2 .ok{color:#8BE9A8}
 .path{font:500 .85rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--cyan);margin:0 0 14px}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.4;-webkit-mask-image:radial-gradient(ellipse at 30% 45%,#000,transparent 72%);mask-image:radial-gradient(ellipse at 30% 45%,#000,transparent 72%)}
 #services,#work{background:var(--panel);border-block:1px solid var(--line)}
 #services .svc{background:var(--bg)}
-#work .card{background:var(--bg)}
 .prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--azure),var(--cyan))}
 .th{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font-size:1.15rem;line-height:1}
 .th:hover{border-color:var(--cyan)}
@@ -171,15 +136,103 @@ footer ul a:hover{color:var(--cyan)}
 .big{font:700 clamp(2.6rem,13.5vw,10.5rem) Unbounded,sans-serif;line-height:1;text-align:center;margin:48px 0 -.12em;background:linear-gradient(var(--azure),transparent 85%);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.55;user-select:none}
 .fl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:20px;padding-bottom:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;position:relative}
 .fl a{color:var(--cyan);text-decoration:none;font-weight:600}
-.work{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.card h3{font-size:1.1rem;margin-bottom:6px}
-.card p{margin:0 0 18px;color:var(--muted)}
-.card ul{list-style:none;margin:0;padding:0}
-.card li+li{border-top:1px solid var(--line)}
-.card a{display:block;padding:12px 0;font-weight:600;text-decoration:none}
-.card a:hover{color:var(--cyan)}
+.dvh{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;padding:30px 28px;align-items:center;background:linear-gradient(160deg,rgba(var(--node),.16),transparent 60%)}
+.dvh h3{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+.dvh p{max-width:46em;margin:14px 0 18px}
+.dvs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.dvs div{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:16px 10px;text-align:center}
+.dvs b{display:block;font:700 1.6rem Unbounded,sans-serif;color:var(--cyan)}
+.dvs span{font-size:.8rem;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+.dvi{display:grid;grid-template-columns:200px minmax(0,1fr);background:#071026;color:#C9D6F2;font:500 .86rem/1.75 ui-monospace,"SF Mono",Menlo,Consolas,monospace;border-top:1px solid var(--line)}
+.dx{border-right:1px solid #16264A;padding:14px 0;display:grid;align-content:start;gap:2px}
+.dx h5{margin:0 0 8px;padding:0 16px;font:600 .72rem Manrope,sans-serif;color:#6F86B8}
+.dx button{font:inherit;color:#9CB0D6;background:none;border:0;border-left:2px solid transparent;text-align:left;padding:5px 16px;cursor:pointer;white-space:nowrap}
+.dx button::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:10px;background:var(--ic,#6F86B8)}
+.dx button:hover{color:#fff}
+.dx button[aria-current="true"]{background:#0F1F40;color:#fff;border-left-color:#3EE0F0}
+.de{min-width:0}
+.dn{padding:8px 18px;border-bottom:1px solid #16264A;color:#fff;font-size:.8rem;background:#0B1733}
+.dw{display:grid;grid-template-columns:minmax(0,1fr) 74px}
+.dw .code{border-radius:0;padding:14px 0;min-height:250px;background:none}
+.mm{border-left:1px solid #16264A;padding:16px 10px;display:grid;align-content:start;gap:4px}
+.mm i{display:block;height:3px;border-radius:2px;background:#2B3F6E}
+.dt{background:#050C1E;border-top:1px solid #16264A;color:#9CB0D6;font:500 .86rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.dth{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid #16264A;color:#6F86B8;font-size:.78rem}
+.dtq{display:flex;gap:6px;flex-wrap:wrap}
+.dtq button{font:600 .75rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#C9D6F2;background:#0F1F40;border:1px solid #1F3A6B;border-radius:999px;padding:3px 11px;cursor:pointer}
+.dtq button:hover{border-color:#3EE0F0;color:#3EE0F0}
+.dto{height:176px;overflow:auto;padding:12px 18px}
+.dto .ok{color:#8BE9A8}.dto .er{color:#FF8DA6}
+.dtp{display:flex;gap:10px;align-items:center;padding:0 18px 14px}
+.dtp input{flex:1;min-width:0;background:none;border:0;border-bottom:1px solid #1F3A6B;border-radius:0;color:#fff;font:inherit;padding:6px 0}
+.dtp input:focus{outline:none;border-bottom-color:#3EE0F0}
+.dtp input::placeholder{color:#4C6196}
+.dsb{display:flex;justify-content:space-between;gap:12px;background:var(--azure);color:var(--on-azure);font:600 .75rem Manrope,sans-serif;padding:6px 16px}
+.sdg{display:grid;grid-template-columns:1fr 1.25fr;gap:34px;padding:30px 28px;align-items:center;background:linear-gradient(200deg,rgba(255,200,69,.1),transparent 55%)}
+.sdl h3{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+.sdl p{margin:14px 0 0}
+.sdsw{display:flex;gap:8px;margin-top:20px}
+.sdsw i{width:26px;height:26px;border-radius:50%;border:2px solid var(--panel)}
+.mon{position:relative;aspect-ratio:16/9;background:radial-gradient(circle at 50% 42%,rgba(var(--node),.22),var(--bg) 72%);border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;perspective:520px;overflow:hidden;margin-bottom:12px}
+.cube{width:84px;height:84px;position:relative;transform-style:preserve-3d;animation:spin 16s linear infinite}
+.cube b{position:absolute;inset:0;border:1.5px solid var(--cyan);background:rgba(var(--node),.1)}
+.cube b:nth-child(1){transform:translateZ(42px)}.cube b:nth-child(2){transform:rotateY(90deg) translateZ(42px)}.cube b:nth-child(3){transform:rotateY(180deg) translateZ(42px)}.cube b:nth-child(4){transform:rotateY(-90deg) translateZ(42px)}.cube b:nth-child(5){transform:rotateX(90deg) translateZ(42px)}.cube b:nth-child(6){transform:rotateX(-90deg) translateZ(42px)}
+@keyframes spin{to{transform:rotateX(360deg) rotateY(360deg)}}
+.rec{position:absolute;top:10px;left:14px;font:600 .72rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#FF8DA6}
+.mcap{position:absolute;left:12px;right:12px;bottom:10px;font:600 .85rem Manrope,sans-serif;color:var(--ink);background:color-mix(in srgb,var(--bg) 72%,transparent);padding:6px 12px;border-radius:8px}
+.tlr{display:grid;grid-template-columns:98px 1fr;gap:10px;border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--bg)}
+.tlb{display:grid;gap:6px}
+.tlb button{height:28px;font:600 .78rem Manrope,sans-serif;color:var(--muted);background:none;border:0;text-align:left;cursor:pointer;border-radius:6px;padding:0 8px}
+.tlb button:hover{color:var(--ink)}
+.tlb button[aria-pressed="true"]{color:var(--ink);background:var(--panel2)}
+.lns{position:relative;display:grid;gap:6px}
+.ln{position:relative;height:28px;background:var(--panel2);border-radius:6px;overflow:hidden}
+.cl{position:absolute;top:3px;bottom:3px;border-radius:5px;font:700 .7rem Manrope,sans-serif;display:flex;align-items:center;padding-left:8px;color:#04122B;transition:opacity .25s}
+.lns.sel .ln:not(.on) .cl{opacity:.3}
+.ph{position:absolute;top:-4px;bottom:-4px;left:0;width:2px;background:var(--ink);box-shadow:0 0 10px rgba(var(--node),.8);animation:play 9s linear infinite}
+@keyframes play{to{left:calc(100% - 2px)}}
 
+.wf{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px}
+.wf button{font:600 .9rem Manrope,sans-serif;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 18px;cursor:pointer}
+.wf button:hover{color:var(--ink);border-color:var(--cyan)}
+.wf button[aria-pressed="true"]{background:var(--azure);border-color:var(--azure);color:var(--on-azure)}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pj{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .25s,border-color .25s}
+.pj:hover{transform:translateY(-4px);border-color:var(--cyan)}
+.pj[hidden]{display:none}
+.pv{aspect-ratio:16/10;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--b));position:relative;overflow:hidden}
+.pv.dk{background:radial-gradient(circle at 50% 45%,rgba(var(--node),.28),#050B1A 72%)}
+.pi{padding:18px 20px 20px;display:grid;gap:6px;flex:1;align-content:start}
+.pt{font:500 .78rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--cyan)}
+.pi h3{font-size:1.1rem}
+.pi p{margin:0;color:var(--muted);font-size:.95rem}
+.pgo{margin-top:8px;font-weight:700;color:var(--azure)}
+.pj:hover .pgo{color:var(--cyan)}
+.bw{width:76%;background:rgba(255,255,255,.94);border-radius:10px;overflow:hidden;box-shadow:0 16px 30px -10px rgba(0,0,0,.5);transition:transform .3s}
+.bwb{display:flex;gap:4px;padding:7px 9px;background:#E6ECF7}
+.bwb i{width:6px;height:6px;border-radius:50%;background:#9AA9C7}
+.bwh{height:44px;margin:8px;border-radius:6px;background:linear-gradient(135deg,var(--a),var(--b))}
+.bwr{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 8px 8px}
+.bwr i{height:20px;border-radius:5px;background:#DCE5F5}
+.pp{width:31%;min-width:88px;background:#fff;border:4px solid #0A1F44;border-radius:16px;padding:8px;display:grid;gap:6px;box-shadow:0 16px 30px -10px rgba(0,0,0,.5);transition:transform .3s}
+.pa{height:44px;border-radius:8px;background:linear-gradient(135deg,var(--a),var(--b))}
+.pl{height:6px;border-radius:3px;background:#DCE5F5}
+.pl.s{width:60%}
+.pb{height:16px;border-radius:8px;background:var(--a)}
+.ia{display:flex;align-items:center;gap:6px}
+.ia u{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));flex:none}
+.ia div{display:grid;gap:3px;flex:1}
+.ia i{height:5px;border-radius:3px;background:#DCE5F5}
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.ig i{aspect-ratio:1;border-radius:3px;background:#DCE5F5}
+.ig i:nth-child(3n+1){background:var(--a)}.ig i:nth-child(4n){background:var(--b)}
+.pj:hover .bw,.pj:hover .pp{transform:translateY(-5px) scale(1.03)}
+.sph{width:46%;color:var(--cyan);animation:sp2 24s linear infinite}
+@keyframes sp2{to{transform:rotate(360deg)}}
+.gd{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;width:62%}
+.gd i{aspect-ratio:1;border-radius:9px;background:#fff;opacity:.92}
+.gd i:nth-child(1){background:var(--a)}.gd i:nth-child(2){border-radius:50%}.gd i:nth-child(4){border-radius:50% 0}.gd i:nth-child(5){background:#0A1F44}.gd i:nth-child(6){background:var(--b)}
+.wn{margin:28px 0 0;color:var(--muted);font-size:.92rem}
 .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
 form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;gap:16px}
 label{font-weight:600;font-size:.92rem;display:grid;gap:7px}
@@ -202,12 +255,11 @@ textarea{min-height:110px;resize:vertical}
 .spot:hover::before{opacity:1}
 
 @media (max-width:900px){
-  .ide{grid-template-columns:1fr}
   .fg{grid-template-columns:1fr 1fr}
-  .vgrid{grid-template-columns:1fr}
-  .pf{border-right:0;border-bottom:1px solid var(--line)}
-  .ex{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;border-right:0;border-bottom:1px solid #16264A;padding:8px 0}
-  .ex h5{display:none}
+  .dvh,.dvi,.sdg{grid-template-columns:1fr}
+  .dx{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;border-right:0;border-bottom:1px solid #16264A;padding:8px 0}
+  .dx h5,.mm{display:none}
+  .dw{grid-template-columns:1fr}
   nav a:not(.cta){display:none}
   .pillars,.groups,.svc,.work,.contact{grid-template-columns:1fr}
   .groups{grid-template-columns:1fr 1fr}
@@ -215,7 +267,7 @@ textarea{min-height:110px;resize:vertical}
   .tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px}
   .tabs button{white-space:nowrap}
   .pane{padding:26px;min-height:0}
-  .crew,.studio{grid-template-columns:1fr}
+  .crew{grid-template-columns:1fr}
   section{padding:68px 0}
 }
 @media (max-width:520px){.fg{grid-template-columns:1fr}.kb{grid-template-columns:1fr 1fr}.chk{grid-template-columns:1fr}.groups{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
@@ -280,14 +332,20 @@ textarea{min-height:110px;resize:vertical}
     <div class="wrap">
       <div class="head"><p class="path">~/team</p><h2>Creative thinking. Technical execution.</h2><p class="lead">A multidisciplinary team combining design, development, people operations and business growth.</p></div>
       <div class="crew">
-        <article class="c wide"><div class="bar"><i></i><i></i><i></i><span>studio / creative-direction</span></div><div class="cb studio"><div class="col"><div class="nm"><h3>Tejaswa Awasthi</h3><span class="rl">Management, design, 3D, video, SEO and paid campaigns</span></div><p>Leads creative direction and project coordination, with hands-on involvement in graphic design, 3D modelling and rendering, video editing, SEO and paid campaign execution. Focused on translating business goals into clear visual communication and digital growth activities.</p><div class="tg"><span>Design</span><span>3D</span><span>Video</span><span>SEO</span><span>Paid campaigns</span></div></div>
-          <div class="stage" aria-hidden="true"><div class="cube"><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="tl"><div style="width:72%;background:#5B9BFF">Design</div><div style="width:55%;margin-left:22%;background:#3EE0F0">3D render</div><div style="width:82%;margin-left:8%;background:#FFC845">Video edit</div><div style="width:44%;margin-left:36%;background:#A99BFF">SEO</div><div style="width:38%;margin-left:12%;background:#FF8DA6">Campaigns</div></div></div></div></article>
-        <article class="c wide hl"><div class="bar"><i></i><i></i><i></i><span>nexazure / vansh.ts</span></div>
-        <div class="vgrid"><aside class="pf"><div class="ring" aria-hidden="true"><b>VM</b></div><div class="nm"><h3>Vansh Mishra</h3><span class="rl">Developer</span></div>
-          <p>Works across software development, programming and technical implementation. Familiar with 5+ programming languages and ethical-hacking-related technologies, and also contributes to SEO. Experience and associations shared: Deloitte, Amroha Police and Innoveneers Technologies.</p>
-          <div class="tg"><span>Software development</span><span>5+ languages</span><span>Ethical-hacking tech</span><span>SEO</span><span>Deloitte</span><span>Amroha Police</span><span>Innoveneers Technologies</span></div></aside>
-        <div class="ide"><div class="ex" id="ex"><h5>explorer</h5></div><div class="ed"><div class="fn" id="fn"></div><div class="code" id="cd"></div><div class="t2" aria-hidden="true"><div><span class="p">$</span> run vansh.ts</div><div>role: Developer</div><div>languages: 5+</div><div>focus: development, ethical hacking, SEO</div><div class="ok">&#10003; ready for your project</div><div><span class="p">$</span> <i class="cur"></i></div></div></div></div></div>
-        <div class="stat" aria-hidden="true"><span>main &middot; 0 problems</span><span>UTF-8 &middot; NEXAZURE</span></div></article>
+        <article class="c wide"><div class="bar"><i></i><i></i><i></i><span>studio / creative-direction</span></div>
+        <div class="sdg"><div class="sdl"><div class="nm"><h3>Tejaswa Awasthi</h3><span class="rl">Management, design, 3D, video, SEO and paid campaigns</span></div>
+          <p>Leads creative direction and project coordination, with hands-on involvement in graphic design, 3D modelling and rendering, video editing, SEO and paid campaign execution. Focused on translating business goals into clear visual communication and digital growth activities.</p>
+          <div class="sdsw" aria-hidden="true"><i style="background:#5B9BFF"></i><i style="background:#3EE0F0"></i><i style="background:#FFC845"></i><i style="background:#A99BFF"></i><i style="background:#FF8DA6"></i></div></div>
+          <div><div class="mon" aria-hidden="true"><div class="cube"><b></b><b></b><b></b><b></b><b></b><b></b></div><span class="rec">&#9679; live preview</span><span class="mcap" id="mcap">Creative direction and project coordination</span></div>
+          <div class="tlr"><div class="tlb" id="tlb" role="group" aria-label="Disciplines"></div><div class="lns" id="lns"><div class="ph" aria-hidden="true"></div></div></div></div></div></article>
+        <article class="c wide hl"><div class="bar"><i></i><i></i><i></i><span>nexazure / vansh-workspace</span></div>
+        <div class="dvh"><div><div class="nm"><h3>Vansh Mishra</h3><span class="rl">Developer</span></div>
+          <p>Works across software development, programming and technical implementation. Familiar with 5+ programming languages and ethical-hacking-related technologies, and also contributes to SEO. Experience and associations shared: Deloitte, Amroha Police and Innovaneers Technologies.</p>
+          <div class="tg"><span>Deloitte</span><span>Amroha Police</span><span>Innovaneers Technologies</span></div></div>
+          <div class="dvs"><div><b>5+</b><span>programming languages</span></div><div><b>3</b><span>organisations in experience</span></div><div><b>SEO</b><span>search visibility</span></div></div></div>
+        <div class="dvi"><div class="dx" id="ex"><h5>explorer</h5></div><div class="de"><div class="dn" id="fn"></div><div class="dw"><div class="code" id="cd"></div><div class="mm" id="mm" aria-hidden="true"></div></div></div></div>
+        <div class="dt"><div class="dth"><span>terminal: try a command</span><div class="dtq" id="qc"></div></div><div class="dto" id="to" aria-live="polite"></div><form class="dtp" id="tf" autocomplete="off"><span class="p">$</span><input id="ti" aria-label="Terminal command" placeholder="type a command, e.g. help" autocapitalize="off" spellcheck="false"></form></div>
+        <div class="dsb" aria-hidden="true"><span>main &middot; 0 problems</span><span>UTF-8 &middot; NEXAZURE</span></div></article>
         <article class="c"><div class="bar"><i></i><i></i><i></i><span>people-ops / reports</span></div><div class="cb"><div class="nm"><h3>Shubham Sharma</h3><span class="rl">HR operations, recruitment and data reporting</span></div>
           <div class="flow" aria-hidden="true"><span>Sourcing</span><em></em><span>Screening</span><em></em><span>Interview</span><em></em><span>Onboarding</span></div>
           <div class="chart" aria-hidden="true"><b style="height:38%"></b><b style="height:55%"></b><b style="height:44%"></b><b style="height:72%"></b><b style="height:60%"></b><b style="height:90%"></b><b style="height:78%"></b></div>
@@ -299,7 +357,7 @@ textarea{min-height:110px;resize:vertical}
           <div class="kb" aria-hidden="true"><div><h4>Lead</h4><u></u><u></u></div><div><h4>Pitch</h4><u></u></div><div><h4>Proposal</h4><u></u></div><div><h4>Closed</h4><u></u></div></div>
           <p>Sales and management experience, including as Chief Sales Executive at VATSGroup. Supports business development, client relationships and commercial coordination.</p></div></article>
       </div>
-      <p class="assoc"><strong>Selected experience and associations:</strong> Utkarsh Tiwari (Pradhan and social worker), VATSGroup, VK Solar Energy, Hotel Red Orchid, Submarine Lounge, Priyadarshan Hotel, Deloitte, Amroha Police, Innoveneers Technologies, British Council.</p>
+      <p class="assoc"><strong>Selected experience and associations:</strong> Utkarsh Tiwari (Pradhan and social worker), VATSGroup, VK Solar Energy, Hotel Red Orchid, Submarine Lounge, Priyadarshan Hotel, Deloitte, Amroha Police, Innovaneers Technologies, British Council.</p>
       <p class="assoc fine">Names above reflect experience and associations shared by team members. Specific project scope and individual involvement can be discussed in a client meeting.</p>
     </div>
   </section>
@@ -307,11 +365,9 @@ textarea{min-height:110px;resize:vertical}
   <section id="work">
     <div class="wrap">
       <div class="head"><p class="path">~/work</p><h2>Selected work</h2><p class="lead">What we have built, and the pages we manage today.</p></div>
-      <div class="work">
-        <div class="card"><div class="bar"><i></i><i></i><i></i><span>viewport / 3d + graphics</span></div><div class="cb"><h3>3D and graphic work</h3><p>Our 3D portfolio and design work.</p><ul><li><a href="https://www.artstation.com/tejaswaawasthi" target="_blank" rel="noopener">ArtStation portfolio</a></li><li><a href="https://drive.google.com/drive/folders/17hWeXLizdeFQyRk9y9BvsUfsIJCESrXS" target="_blank" rel="noopener">Design samples folder</a></li></ul></div></div>
-        <div class="card"><div class="bar"><i></i><i></i><i></i><span>https://  websites + apps</span></div><div class="cb"><h3>Websites and apps</h3><p>Created by our team.</p><ul><li><a href="https://www.vksolarsolutions.com/" target="_blank" rel="noopener">VK Solar Solutions website</a></li><li><a href="https://play.google.com/store/apps/details?id=com.solarsevahome.app" target="_blank" rel="noopener">Solar Seva Home app</a></li><li><a href="https://www.vatsgroup.co.in/about" target="_blank" rel="noopener">VATSGroup website</a></li></ul></div></div>
-        <div class="card"><div class="bar"><i></i><i></i><i></i><span>@  managed accounts</span></div><div class="cb"><h3>Social pages</h3><p>Currently managed by us.</p><ul><li><a href="https://www.instagram.com/vatsgroupindia/" target="_blank" rel="noopener">VATSGroup India on Instagram</a></li><li><a href="https://www.instagram.com/utkarsh_tiwari_3986" target="_blank" rel="noopener">Utkarsh Tiwari on Instagram</a></li></ul></div></div>
-      </div>
+      <div class="wf" id="wf" role="group" aria-label="Filter work"></div>
+      <div class="work" id="wk"></div>
+      <p class="wn">Previews are illustrative. Visit each link to see the real work.</p>
     </div>
   </section>
 
@@ -374,23 +430,66 @@ show(0);
 var F={
 "vansh.ts":[`<span class="k">const</span> <span class="p">vansh</span> = {`,`  role: <span class="s">"Developer"</span>,`,`  works_on: [`,`    <span class="s">"software development"</span>,`,`    <span class="s">"programming"</span>,`,`    <span class="s">"technical implementation"</span>,`,`  ],`,`  languages: <span class="s">"5+"</span>,`,`  also: <span class="s">"ethical-hacking-related technologies"</span>,`,`  seo: [<span class="s">"technical SEO"</span>, <span class="s">"on-page SEO"</span>, <span class="s">"website audits"</span>],`,`};`],
 "seo.json":[`{`,`  <span class="p">"seo"</span>: [`,`    <span class="s">"website audits"</span>,`,`    <span class="s">"on-page SEO"</span>,`,`    <span class="s">"technical SEO"</span>`,`  ]`,`}`],
-"experience.json":[`{`,`  <span class="p">"experience"</span>: [`,`    <span class="s">"Deloitte"</span>,`,`    <span class="s">"Amroha Police"</span>,`,`    <span class="s">"Innoveneers Technologies"</span>`,`  ]`,`}`],
+"experience.json":[`{`,`  <span class="p">"experience"</span>: [`,`    <span class="s">"Deloitte"</span>,`,`    <span class="s">"Amroha Police"</span>,`,`    <span class="s">"Innovaneers Technologies"</span>`,`  ]`,`}`],
 "skills.md":[`<span class="k">#</span> Skills`,``,`- Software development`,`- Programming in 5+ languages`,`- Technical implementation`,`- Ethical-hacking-related technologies`,`- SEO`]
 };
 var IC={ts:'#3EE0F0',json:'#FFC845',md:'#A99BFF'};
-var ex=document.getElementById('ex'),fn=document.getElementById('fn'),cd=document.getElementById('cd');
+var ex=document.getElementById('ex'),fn=document.getElementById('fn'),cd=document.getElementById('cd'),mm=document.getElementById('mm');
 function openF(n){
   [].forEach.call(ex.querySelectorAll('button'),function(b){b.setAttribute('aria-current',b.textContent===n)});
   fn.textContent=n;
   cd.innerHTML=F[n].map(function(l){return '<div>'+l+'</div>'}).join('');
+  mm.innerHTML=F[n].map(function(l){return '<i style="width:'+Math.min(100,Math.max(12,l.replace(/<[^>]+>/g,'').length*3))+'%"></i>'}).join('');
 }
 Object.keys(F).forEach(function(n){var b=document.createElement('button');b.type='button';b.textContent=n;b.style.setProperty('--ic',IC[n.split('.').pop()]);b.onclick=function(){openF(n)};ex.appendChild(b)});
 openF('vansh.ts');
 
+(function(){
+  var to=document.getElementById('to'),ti=document.getElementById('ti'),qc=document.getElementById('qc');
+  var CMD={
+    help:['Available commands:','  whoami       who is Vansh','  skills       what he works with','  experience   where he has worked','  seo          search optimisation work','  hire         open the contact form','  clear        clear the screen'],
+    whoami:['Vansh Mishra, Developer at NEXAZURE.','Works across software development, programming and technical implementation.'],
+    skills:['software development','programming (5+ languages)','technical implementation','ethical-hacking-related technologies','SEO'],
+    experience:['Deloitte','Amroha Police','Innovaneers Technologies'],
+    seo:['website audits','on-page SEO','technical SEO']
+  };
+  function out(lines,cls){lines.forEach(function(l){var d=document.createElement('div');d.textContent=l;if(cls)d.className=cls;to.appendChild(d)});to.scrollTop=to.scrollHeight}
+  function run(c){
+    c=c.trim().toLowerCase();
+    var d=document.createElement('div');d.innerHTML='<span class="p">$</span> ';d.appendChild(document.createTextNode(c));to.appendChild(d);
+    if(!c)return;
+    if(c==='clear'){to.innerHTML='';return}
+    if(c==='hire'){out(['Opening the contact form...'],'ok');setTimeout(function(){document.getElementById('contact').scrollIntoView({behavior:'smooth'})},500);return}
+    if(CMD[c])out(CMD[c]);else out(['command not found: '+c+'. Type help.'],'er');
+  }
+  out(['Welcome to the NEXAZURE developer terminal.','Type a command or tap one above. Try: help']);
+  ['help','whoami','skills','experience','seo','hire'].forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c;b.onclick=function(){run(c)};qc.appendChild(b)});
+  document.getElementById('tf').addEventListener('submit',function(e){e.preventDefault();run(ti.value);ti.value=''});
+})();
+
+(function(){
+  var TK=[['Design','Graphic design','#5B9BFF',0,66],['3D','3D modelling and rendering','#3EE0F0',18,56],['Video','Video editing','#FFC845',6,80],['SEO','SEO','#A99BFF',34,46],['Campaigns','Paid campaign execution','#FF8DA6',10,40]];
+  var tlb=document.getElementById('tlb'),lns=document.getElementById('lns'),mcap=document.getElementById('mcap'),ph=lns.firstChild,sel=-1,B=[],L=[];
+  var base='Creative direction and project coordination';
+  function pick(i){
+    sel=sel===i?-1:i;
+    B.forEach(function(b,j){b.setAttribute('aria-pressed',j===sel)});
+    L.forEach(function(l,j){l.classList.toggle('on',j===sel)});
+    lns.classList.toggle('sel',sel>-1);
+    mcap.textContent=sel<0?base:TK[sel][1];
+  }
+  TK.forEach(function(t,i){
+    var b=document.createElement('button');b.type='button';b.textContent=t[0];b.setAttribute('aria-pressed','false');b.onclick=function(){pick(i)};tlb.appendChild(b);B.push(b);
+    var ln=document.createElement('div');ln.className='ln';
+    var c=document.createElement('div');c.className='cl';c.textContent=t[0];c.style.cssText='left:'+t[3]+'%;width:'+t[4]+'%;background:'+t[2];
+    ln.appendChild(c);lns.insertBefore(ln,ph);L.push(ln);
+  });
+})();
+
 var mq=document.getElementById('mq');
 for(var r=0;r<2;r++)S.forEach(function(d){var s=document.createElement('span');s.textContent=d[0];mq.appendChild(s)});
 
-document.querySelectorAll('.groups div,.card,.c,form').forEach(function(el){
+document.querySelectorAll('.groups div,.pj,.c,#f').forEach(function(el){
   el.classList.add('spot');
   el.addEventListener('pointermove',function(e){var b=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-b.left)+'px');el.style.setProperty('--my',(e.clientY-b.top)+'px')});
 });
@@ -457,7 +556,41 @@ addEventListener('scroll',function(){var h=document.documentElement,t=h.scrollHe
 (function(){
   if(!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1});
-  document.querySelectorAll('.head,.groups,.approach,.svc,.note,.crew>.c,.work>.card,.contact>*,.fg>*').forEach(function(el){el.classList.add('rv');io.observe(el)});
+  document.querySelectorAll('.head,.groups,.approach,.svc,.note,.crew>.c,.work>.pj,.contact>*,.fg>*').forEach(function(el){el.classList.add('rv');io.observe(el)});
+})();
+
+(function(){
+  var SPH='<svg class="sph" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="50" cy="50" r="32"/><ellipse cx="50" cy="50" rx="32" ry="12"/><ellipse cx="50" cy="50" rx="32" ry="12" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="32" ry="12" transform="rotate(120 50 50)"/><ellipse cx="50" cy="50" rx="12" ry="32"/></g></svg>';
+  var V={
+    web:'<div class="bw"><div class="bwb"><i></i><i></i><i></i></div><div class="bwh"></div><div class="bwr"><i></i><i></i><i></i></div></div>',
+    app:'<div class="pp"><div class="pa"></div><div class="pl"></div><div class="pl s"></div><div class="pb"></div></div>',
+    ig:'<div class="pp"><div class="ia"><u></u><div><i></i><i></i></div></div><div class="ig"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>',
+    d3:SPH,
+    gd:'<div class="gd"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
+  };
+  var P=[
+    ['d3','3D and graphics','ArtStation portfolio','Our 3D portfolio and design work.','https://www.artstation.com/tejaswaawasthi','#3EE0F0','#2F7BFF',1],
+    ['gd','3D and graphics','Design samples folder','Our social media work, 3D portfolio and much more.','https://drive.google.com/drive/folders/17hWeXLizdeFQyRk9y9BvsUfsIJCESrXS','#FFC845','#FF8DA6'],
+    ['web','Websites and apps','VK Solar Solutions','Website created by our team.','https://www.vksolarsolutions.com/','#FFC845','#2F7BFF'],
+    ['app','Websites and apps','Solar Seva Home','App created by our team, available on Google Play.','https://play.google.com/store/apps/details?id=com.solarsevahome.app','#3EE0F0','#2FBF8F'],
+    ['web','Websites and apps','VATSGroup','Website created by our team.','https://www.vatsgroup.co.in/about','#2F7BFF','#A99BFF'],
+    ['ig','Social pages','VATSGroup India','Instagram page currently managed by us.','https://www.instagram.com/vatsgroupindia/','#A99BFF','#FF8DA6'],
+    ['ig','Social pages','Utkarsh Tiwari','Instagram page currently managed by us.','https://www.instagram.com/utkarsh_tiwari_3986','#FF8DA6','#FFC845']
+  ];
+  var wk=document.getElementById('wk'),wf=document.getElementById('wf');
+  P.forEach(function(x){
+    var a=document.createElement('a');a.className='pj';a.href=x[4];a.target='_blank';a.rel='noopener';a.dataset.k=x[1];
+    a.innerHTML='<div class="pv'+(x[7]?' dk':'')+'" style="--a:'+x[5]+';--b:'+x[6]+'">'+V[x[0]]+'</div><div class="pi"><span class="pt"></span><h3></h3><p></p><span class="pgo">Visit</span></div>';
+    a.querySelector('.pt').textContent=x[1];a.querySelector('h3').textContent=x[2];a.querySelector('p').textContent=x[3];
+    wk.appendChild(a);
+  });
+  var F=['All','Websites and apps','3D and graphics','Social pages'];
+  function filt(f){
+    [].forEach.call(wf.children,function(b){b.setAttribute('aria-pressed',b.textContent===f)});
+    [].forEach.call(wk.children,function(a){a.hidden=!(f==='All'||a.dataset.k===f)});
+  }
+  F.forEach(function(f){var b=document.createElement('button');b.type='button';b.textContent=f;b.onclick=function(){filt(f)};wf.appendChild(b)});
+  filt('All');
 })();
 </script>
 </body>
